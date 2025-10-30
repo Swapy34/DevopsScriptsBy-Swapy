@@ -1,0 +1,20 @@
+pipeline {
+    agent any
+    stages{
+        stage('hello there'){
+            steps {
+                echo 'this is my first pipeline'
+            }
+        }
+        stage('this is stage2'){
+            steps{
+                echo 'Building'
+            }
+        }
+        stage('artifact'){
+            steps{
+                echo 's3 or nexus'
+            }
+        }
+    }
+}

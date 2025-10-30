@@ -1,0 +1,28 @@
+step 1--->
+
+docker pull jenkins/jenkins:lts
+
+step 2--->
+
+docker run -d \
+  --name jenkins \
+  -p 8080:8080 -p 50000:50000 \
+  -v jenkins_home:/var/jenkins_home \
+  jenkins/jenkins:lts
+
+
+step 3--->
+docker logs jenkins
+
+
+
+Now paste the IP in browser
+
+then  use cat command to get the password
+cat /var/lim.......
+
+
+if you didn't get it then go and use 
+
+# If your container is named "jenkins"
+docker exec -it jenkins cat /var/jenkins_home/secrets/initialAdminPassword

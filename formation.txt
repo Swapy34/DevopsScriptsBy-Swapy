@@ -1,0 +1,16 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Launch an EC2 instance in a VPC
+
+Resources:
+  MyEC2Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      InstanceType: t2.micro
+      ImageId: ami-07378eee6a8e82f97  
+      KeyName: swapyec2              
+      SubnetId: subnet-1234567890abcdef 
+      SecurityGroupIds:
+        - sg-00691aa21666c5e35         
+      Tags:
+        - Key: Name
+          Value: MyEC2Instance
